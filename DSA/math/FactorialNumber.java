@@ -2,19 +2,14 @@ package math;
 
 public class FactorialNumber {
     public static int factorial(int n) {
-        //constraint 0 <= n <= 10
-        if(n<= 0 || n>10){
+        // Constraint: 0 <= n <= 10
+        if (n < 0 || n > 10) {
             return 0;
         }
-        int product =1;
-        int fact =1;
-        while(n>0){
-            product = n *fact;
-            fact = n-1;
-            n= n-1;
+        if (n == 0) {
+            return 1;
         }
-        return product;
-
+        return n * factorial(n - 1);
     }
 
     public static void main(String[] args) {
