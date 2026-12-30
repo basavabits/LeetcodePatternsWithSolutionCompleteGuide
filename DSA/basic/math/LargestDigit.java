@@ -1,4 +1,4 @@
-package math;
+package basic.math;
 
 public class LargestDigit {
     public static int largestDigit(int n) {

@@ -1,4 +1,4 @@
-package math;
+package basic.math;
 
 public class ArmstrongNumber {
 
@@ -34,7 +34,7 @@ public class ArmstrongNumber {
 
     public static void main(String[] args) {
 
-        System.out.println(isArmstrong(0));
+        System.out.println(isArmstrong(153));
     }
 }
 

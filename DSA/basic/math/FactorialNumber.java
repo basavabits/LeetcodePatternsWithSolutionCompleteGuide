@@ -1,4 +1,4 @@
-package math;
+package basic.math;
 
 public class FactorialNumber {
     public static int factorial(int n) {

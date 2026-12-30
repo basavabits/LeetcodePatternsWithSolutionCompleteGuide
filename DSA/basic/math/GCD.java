@@ -1,4 +1,4 @@
-package math;
+package basic.math;
 
 public class GCD {
     //The Greatest Common Divisor (GCD) of two integers is the largest positive integer that divides both of the integers.
