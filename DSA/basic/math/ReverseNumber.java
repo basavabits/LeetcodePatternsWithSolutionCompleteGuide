@@ -1,4 +1,4 @@
-package math;
+package basic.math;
 
 public class ReverseNumber {
     public static int reverseNumber(int n) {

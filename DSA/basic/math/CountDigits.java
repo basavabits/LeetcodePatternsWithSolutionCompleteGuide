@@ -1,4 +1,4 @@
-package math;
+package basic.math;
 
 public class CountDigits {
 //assuming the incoming digit has atleast one integer value
