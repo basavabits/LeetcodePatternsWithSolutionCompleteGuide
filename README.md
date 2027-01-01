@@ -1,42 +1,80 @@
 # LeetCode Patterns with Java Solutions
 
-This repository contains beginner-friendly Java implementations and explanations for
-number-manipulation data structures and algorithms problems. Solutions live under
-`DSA/<pattern>/`; the current examples are in `DSA/basic.math/`.
+A beginner-friendly collection of Java implementations for basic array and number
+problems. Each source file includes its implementation, a runnable `main` method,
+and explanations of the intuition and approach.
+
+## Repository layout
+
+```text
+DSA/
+└── basic/
+    ├── array/   Array fundamentals
+    └── math/    Number and digit problems
+```
+
+Java packages follow the directory structure: `basic.array` and `basic.math`.
 
 ## Prerequisites
 
-Install a Java Development Kit (JDK) 8 or newer. Verify it is available:
+Install a Java Development Kit (JDK) 8 or newer, then verify it is available:
 
 ```bash
 java -version
 javac -version
 ```
 
-The repository does not use Maven, Gradle, or a dedicated build script. Compile it
-with the JDK directly.
+The repository has no Maven or Gradle configuration; compile the sources directly
+with `javac`.
 
-## Running an example
+## Running examples
 
-Run every command from the repository root.
+Run all commands from the repository root.
+
+Compile every Java source into an `out` directory:
 
 ```bash
-javac -d out DSA/basic.math/*.java
-java -cp out basic.math.CountDigits
+javac -d out $(find DSA -name "*.java")
 ```
 
-The `basic.math` part is the package declaration in each source file, and `out` is the
-directory where `javac` writes the compiled `.class` files. Replace
-`CountDigits` with any class listed below.
+Then run a class using its package-qualified name:
+
+```bash
+java -cp out basic.math.CountDigits
+java -cp out basic.array.ReverseArray
+```
+
+To compile only one topic:
+
+```bash
+javac -d out DSA/basic/math/*.java
+javac -d out DSA/basic/array/*.java
+```
+
+## Array examples
+
+| Class | Covers |
+| --- | --- |
+| `basic.array.SumArrayElements` | Sum every element in an array |
+| `basic.array.IsArraySorted` | Check for non-decreasing sorted order |
+| `basic.array.ReverseArray` | Reverse an array in place |
+| `basic.array.CountOddInArray` | Count odd elements |
 
 ## Math examples
 
-| Class | Main example |
+| Class | Covers |
 | --- | --- |
-| `basic.math.CountDigits` | Counts digits in `92` |
-| `basic.math.CountOddDigits` | Counts odd digits in `12345` |
-| `basic.math.FactorialNumber` | Prints `factorial(5)` |
-| `basic.math.LargestDigit` | Finds the largest digit in `2422` |
-| `basic.math.PalindromeNumber` | Checks whether `11211` is a palindrome |
-| `basic.math.ReverseNumber` | Reverses `1234` |
+| `basic.math.CountDigits` | Count the digits in an integer |
+| `basic.math.CountOddDigits` | Count the odd digits in an integer |
+| `basic.math.FactorialNumber` | Calculate `n!` |
+| `basic.math.LargestDigit` | Find the largest digit |
+| `basic.math.ReverseNumber` | Reverse the digits of an integer |
+| `basic.math.PalindromeNumber` | Check whether an integer is a palindrome |
+| `basic.math.ArmstrongNumber` | Check whether an integer is an Armstrong number |
+| `basic.math.PerfectNumber` | Check whether an integer is perfect |
+| `basic.math.PrimeNumber` | Check whether an integer is prime |
+| `basic.math.CountPrimeNumbers` | Count primes up to `n` |
+| `basic.math.AllDivisors` | Find all divisors of an integer |
+| `basic.math.GCD` | Find the greatest common divisor of two integers |
+| `basic.math.LCM` | Find the least common multiple of two integers |
 
